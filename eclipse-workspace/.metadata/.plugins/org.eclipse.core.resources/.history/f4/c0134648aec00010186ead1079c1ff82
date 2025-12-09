@@ -1,0 +1,11 @@
+package employeelinnkedlist;
+
+public class Method {
+	public void display(Node head) {
+		while (head!=null) {
+			System.out.println(head.data);
+			head =head.next;
+		}
+	}
+
+}

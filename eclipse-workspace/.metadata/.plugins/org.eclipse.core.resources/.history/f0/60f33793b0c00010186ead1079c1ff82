@@ -1,0 +1,41 @@
+package employeelinnkedlist;
+
+public class Method {
+	Node head;
+	public void display() {
+		 Node temp =head;
+		while (head!=null) {
+			System.out.println(head.data);
+			head =head.next;
+		}
+	}
+	
+	 public void add(Employee emp) {
+	        Node newNode = new Node(emp);
+	        if (head == null) {
+	            head = newNode;
+	        } else {
+	            Node temp = head;
+	            while (temp.next != null) {
+	                temp = temp.next;
+	            }
+	            temp.next = newNode;
+	        }
+	    }
+	 public void update(int id, String newName, String newDept) {
+		 Node temp =head;
+		 while (temp != null) {
+	            if (temp.data.id == id) {
+	                temp.data.name = newName;
+	                temp.data.department = newDept;
+	                System.out.println("Updated Employee: " + temp.data);
+	                return;
+	            }
+	            temp = temp.next;
+	        }
+	 }
+
+
+	
+
+}

@@ -1,0 +1,26 @@
+package employeelinnkedlist;
+
+public class Method {
+	Node head;
+	public void display() {
+		Node temp =head;
+		while(temp!=null) {
+			System.out.println(temp.data);
+		}	
+	}
+	public void add(Employee emp) {
+		Node newnode =new Node(emp);
+		  if (head == null) {
+		        head = newnode;
+		    }
+		  else {
+			  Node temp = head;
+			  while(temp.next!=null) {
+				  temp=temp.next;
+			  }
+			  temp =newnode;
+		  }
+		
+		
+	}
+}

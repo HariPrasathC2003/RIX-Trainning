@@ -1,0 +1,40 @@
+package oops;
+
+
+abstract class HeadOffice{
+	abstract void verify();
+	void issue() {
+		System.out.println("Pass");
+	}
+}
+class ChennaiOffice extends HeadOffice{
+
+	@Override
+	void verify() {
+		// TODO Auto-generated method stub
+		System.out.println("verify with aadhar");
+		
+	}
+	
+}
+
+class VnrOffice extends HeadOffice{
+
+	@Override
+	void verify() {
+		// TODO Auto-generated method stub
+		System.out.println("Verify wuth Voter ID");
+		
+	}
+	
+}
+
+
+public class AbstractDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

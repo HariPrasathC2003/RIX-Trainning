@@ -1,0 +1,44 @@
+package oops;
+
+interface HeadOf{
+	void verify();
+	void issue();
+	void reissue();
+}
+
+class ChennaiOf implements HeadOf{
+
+	@Override
+	public void verify() {
+		// TODO Auto-generated method stub
+		System.out.println("Verify Aadhaar");
+		
+	}
+
+	@Override
+	public void issue() {
+		// TODO Auto-generated method stub
+		System.out.println("Issue passport");
+	}
+
+	@Override
+	public void reissue() {
+		// TODO Auto-generated method stub
+		System.out.println("RE issue the passport");
+		
+	}
+	
+}
+
+public class InterfaceDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		ChennaiOf p =new ChennaiOf();
+		p.verify();
+		p.issue();
+		p.reissue();
+
+	}
+
+}

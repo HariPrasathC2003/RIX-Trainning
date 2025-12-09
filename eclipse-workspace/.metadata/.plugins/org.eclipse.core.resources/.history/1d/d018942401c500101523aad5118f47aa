@@ -1,0 +1,19 @@
+package oops;
+
+
+abstract class HeadOffice{
+	abstract void verify();
+	void issue() {
+		System.out.println("Pass");
+	}
+}
+
+
+public class AbstractDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,73 @@
+package com.shipmentmanagementsystem;
+import java.util.*;
+
+public class MainApp {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Scanner sc=new Scanner(System.in);
+
+		ShipmentManagementSystem system =new ShipmentManagementSystem();
+		System.out.println("\n\tWelcome to Shipment Management System\n");
+		while(true) {
+			System.out.println(" 1.Add Shipments\n 2.View All Shipments \n 3.Search Shipment\n 4.Update Shipments\n 5.Delete Shipments\n 6.Exit");
+			System.out.println("Enter the choice");
+			int userinput =sc.nextInt();
+			 switch (userinput) {
+             case 1:
+                 System.out.println("1. Domestic Shipement");
+                 System.out.println("2. International Shipment");
+                 System.out.println("3. Express Shipment");
+                 int input = sc.nextInt();
+                 sc.nextLine();
+
+                 System.out.print("Enter  Shipment ID: ");
+                 String id = sc.next();
+                 System.out.print("Enter Customer Name: ");
+                 String nm = sc.next();
+                 System.out.print("Enter the Orgin");
+                 String or = sc.next();
+                 System.out.print("Enter Destination : ");
+                 String d = sc.next();
+                 System.out.print("Enter Weight : ");
+                 double w = sc.nextDouble();
+                 System.out.print("Enter Base Charge : ");
+                 double bc = sc.nextDouble();
+
+                 if (input == 1) {
+                     System.out.print("Enter StateCode: ");
+                     String sd = sc.next();
+                     system.add(new DomasticShipment(id, nm, or, d, w,bc,sd));
+                 }
+                
+                  else if (input == 2) {
+                     System.out.print("Enter the country code :");
+                     String Cc=sc.next();
+                     System.out.println("Enter the CustomerFee");
+                     double cf=sc.nextDouble();
+                   //countryCode (String), customsFee (double) 
+                     boolean projector = sc.nextBoolean();
+                     MediumRoom m=new MediumRoom(id, or, hrs, r, projector);
+                     system.add(m);
+                 } 
+                 break;
+                  //else if (input == 3) {
+//                     System.out.print("Has video conference (true/false): ");
+//                     boolean video = sc.nextBoolean();
+//                     System.out.print("Catering included (true/false): ");
+//                     boolean catering = sc.nextBoolean();
+//                     system.add(new LargeRoom(id, or, hrs, r, video, catering));
+//                 }
+//                 break;
+                     
+             case 2:
+            	 System.exit(0);
+                   
+                  	 
+
+			 }
+		}
+	}
+	
+
+}

@@ -1,0 +1,19 @@
+package oops;
+
+class Bank{
+	void deposit() {
+		System.out.println("Deposits money");
+	}
+	void withdraw() {
+		System.out.println("withdraw");
+	}
+}
+
+public class InhDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

@@ -1,0 +1,31 @@
+package oops;
+
+class Vehicle{
+	public Vehicle(){
+		System.out.println("Constructor form Super class");
+		
+	}
+	public Vehicle(String type) {
+		System.out.println(type);
+	}
+
+	void sayHi() {
+		System.out.println("Hai");
+	}
+}
+
+class Bus extends Vehicle{
+	public Bus() {
+		System.out.println("Constructor form child");
+	}
+}
+
+public class ConstDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Bus b1 =new Bus();
+
+	}
+
+}

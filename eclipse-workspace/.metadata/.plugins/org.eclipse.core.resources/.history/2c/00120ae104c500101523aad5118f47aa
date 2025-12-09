@@ -1,0 +1,19 @@
+package oops;
+
+abstract class Shape1{
+	int area;
+	String color;
+	abstract void calArea(int len);
+	void setcolor(String color) {
+		this.color=color;
+	}
+}
+
+public class Shape {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

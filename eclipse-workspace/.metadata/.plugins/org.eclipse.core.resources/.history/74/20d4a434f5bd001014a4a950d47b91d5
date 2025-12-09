@@ -1,0 +1,8 @@
+package com.linkedlist;
+
+public class Linkedlistclass {
+	public static void main(String [] args) {
+		
+	}
+
+}

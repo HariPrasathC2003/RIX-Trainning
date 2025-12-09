@@ -1,0 +1,39 @@
+package oops;
+
+interface HeadOffice{
+	void verify();
+	void issue();
+	void reissue();
+}
+
+class ChennaiOffice implements HeadOffice{
+
+	@Override
+	public void verify() {
+		// TODO Auto-generated method stub
+		System.out.println("Verify Aadhaar");
+		
+	}
+
+	@Override
+	public void issue() {
+		// TODO Auto-generated method stub
+		
+	}
+
+	@Override
+	public void reissue() {
+		// TODO Auto-generated method stub
+		
+	}
+	
+}
+
+public class InterfaceDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

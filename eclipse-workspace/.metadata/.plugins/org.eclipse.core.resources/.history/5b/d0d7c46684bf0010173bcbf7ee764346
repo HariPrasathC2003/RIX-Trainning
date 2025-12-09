@@ -1,0 +1,32 @@
+package com.searchdemo;
+
+public class Linearsearchdemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int [] a = {1,2,3,4,5,6};
+		int key =4;
+//		for(int i : a) {
+//			if(i==key) {
+//				System.out.println("True"); //linear search
+//				break;
+//			}
+//		}
+		
+		int left =0 , right =a.length-1;
+		while(left<=right) {
+			int mid = (left +right)/2;
+			if(a[mid]==key) {
+				System.out.println("True");
+			}
+			else if (a[mid]<key) {
+				left =mid +1;
+			}
+			else {
+				right =mid-1;
+			}
+		}
+
+	}
+
+}

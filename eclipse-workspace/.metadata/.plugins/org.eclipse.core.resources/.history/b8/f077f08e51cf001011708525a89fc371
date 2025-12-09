@@ -1,0 +1,36 @@
+package com.abc;
+
+abstract class script {
+	private int id;
+	public int getId() {
+		return id;
+	}
+	public void setId(int id) {
+		this.id = id;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	private String name;
+	abstract void dispalay();
+	public script(int id, String name) {
+		super();
+		this.id = id;
+		this.name = name;
+	}
+
+}
+
+class Child extends script{
+	
+
+	public Child(int id, String name) {
+		super(id, name);
+		// TODO Auto-generated constructor stub
+		
+	}
+	
+}

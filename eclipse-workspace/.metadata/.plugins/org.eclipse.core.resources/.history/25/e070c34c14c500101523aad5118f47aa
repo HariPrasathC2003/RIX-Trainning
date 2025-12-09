@@ -1,0 +1,24 @@
+package oops;
+class car{
+	String model;
+	String manufacturer;
+	
+	car(){
+		model ="City";
+		manufacturer ="Honda";
+	}
+	void display() {
+		System.out.println( manufacturer+" "+model);
+	}
+}
+
+public class ConstructorDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		car c1 =new car();
+		c1.display();
+
+	}
+
+}

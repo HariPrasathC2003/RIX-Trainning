@@ -1,0 +1,16 @@
+package employeelinnkedlist;
+
+public class Main {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Method m =new Method();
+//		Employee e1 =new Employee(1,"hari","IT",40000);
+//		Node head =new Node(e1);
+		Node head =new Node(new  Employee(1,"hari","IT",5000));
+		m.display();
+		//System.out.println(head.data);
+
+	}
+
+}

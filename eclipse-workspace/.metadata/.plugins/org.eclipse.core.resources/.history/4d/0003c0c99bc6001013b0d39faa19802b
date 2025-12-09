@@ -1,0 +1,15 @@
+package com.shipmentmanagementsystem;
+import java.util.*;
+public class MainApp {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Scanner sc=new Scanner(System.in);
+		System.out.println("\t\nWelcome to Shipment Management System\n");
+		//while(true) {
+			System.out.println(" 1.Add Shipments\n 2.View All Shipments /n 3.Search Shipment\n 4.Update Shipments\n 5.Delete Shipments\n 6.Exit");
+//		}
+
+	}
+
+}

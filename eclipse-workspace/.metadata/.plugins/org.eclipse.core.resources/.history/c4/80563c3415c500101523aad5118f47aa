@@ -1,0 +1,41 @@
+package oops;
+class car{
+	String model;
+	String manufacturer;
+	
+	car(){//Default Constructor
+		model ="City";
+		manufacturer ="Honda";
+	}
+	
+	car(String model ,String manufacturer){
+		this.manufacturer=manufacturer;
+		this.model=model;
+		
+	}
+	
+	car(String model ,String manufacturer,int mileage){
+		this.manufacturer=manufacturer;
+		this.model=model;
+		System.out.println(manufacturer+" "+model+" "+mileage);
+	}
+	
+	void display() {
+		System.out.println( manufacturer+" "+model);
+	}
+}
+
+public class ConstructorDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		car c1 =new car();
+		c1.display();
+		car c2=new car("Coper","Mini"); //constructor over loading
+		c2.display();
+		car c3=new car("Tata","Safari",100); 
+		
+
+	}
+
+}

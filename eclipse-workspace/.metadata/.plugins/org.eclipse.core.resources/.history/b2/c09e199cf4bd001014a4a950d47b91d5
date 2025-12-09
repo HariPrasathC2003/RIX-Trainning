@@ -1,0 +1,30 @@
+package com.linkedlist;
+
+
+class Node{
+	Object data; //instance
+	Node next;
+	
+	public Node(Object data) {
+		this.data=data; //local
+		this.next=null;
+	}
+	
+	Node(){
+		System.out.println("Node contructor is called");//default constructor
+	}
+}
+public class LinkedlistDemo {
+	public static void main(String [] args) {
+		Node head =new Node(new  Employee(1,"hari",20));
+		head.next=new Node(new Employee(2,"Kamalesh",21));
+		head.next.next=new Node(new Employee(3,"mathava",22));
+		while(head!=null) {
+			System.out.println(head.data);
+			head=head.next;
+		}
+		
+		
+	}
+
+}

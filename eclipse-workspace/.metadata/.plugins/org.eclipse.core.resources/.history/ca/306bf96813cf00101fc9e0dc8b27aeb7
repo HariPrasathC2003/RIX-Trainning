@@ -1,0 +1,38 @@
+package oops;
+
+class Bank{
+	Bank(){
+	System.out.println("iam ");	
+	}
+	void deposit() {
+		System.out.println("Deposits money");
+	}
+	void withdraw() {
+		System.out.println("withdraw");
+	}
+}
+
+class Icicbank extends Bank{ //subclass , Derived , Child
+	 Icicbank() {
+		//super();
+		System.out.println("HAppy");
+	}
+	
+}
+
+public class InhDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub\
+		Icicbank i =new Icicbank();
+		String s ="hari";
+		String s1 =new String("hari");
+		System.out.println(s==s1);
+		
+		
+//		i.deposit();
+//		i.withdraw();
+
+	}
+
+}

@@ -1,0 +1,9 @@
+package employeelinnkedlist;
+
+public class Employee {
+	int id; 
+	String name;
+	String department;
+	long Salary;
+
+}

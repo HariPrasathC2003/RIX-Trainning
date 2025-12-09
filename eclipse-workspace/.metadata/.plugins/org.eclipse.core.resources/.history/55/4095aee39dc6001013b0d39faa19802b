@@ -1,0 +1,113 @@
+package com.shipmentmanagementsystem;
+
+
+
+abstract class ShipmentBookings {
+	
+	private String shipmentid;
+	private String customername;
+	private String orgin;
+	private String destination;
+	private double weight;
+	private double basecharge;
+	public ShipmentBookings(String shipmentid, String customername, String orgin, String destination, double weight,
+			double basecharge) {
+		super();
+		this.shipmentid = shipmentid;
+		this.customername = customername;
+		this.orgin = orgin;
+		this.destination = destination;
+		this.weight = weight;
+		this.basecharge = basecharge;
+	}
+	public String getShipmentid() {
+		return shipmentid;
+	}
+	public void setShipmentid(String shipmentid) {
+		this.shipmentid = shipmentid;
+	}
+	public String getCustomername() {
+		return customername;
+	}
+	public void setCustomername(String customername) {
+		this.customername = customername;
+	}
+	public String getOrgin() {
+		return orgin;
+	}
+	public void setOrgin(String orgin) {
+		this.orgin = orgin;
+	}
+	public String getDestination() {
+		return destination;
+	}
+	public void setDestination(String destination) {
+		this.destination = destination;
+	}
+	public double getWeight() {
+		return weight;
+	}
+	public void setWeight(double weight) {
+		this.weight = weight;
+	}
+	public double getBasecharge() {
+		return basecharge;
+	}
+	public void setBasecharge(double basecharge) {
+		this.basecharge = basecharge;
+	}
+	
+	abstract double calculateCost(); 
+
+	abstract double displayDetails();
+
+}
+
+class DomasticShipment extends ShipmentBookings {
+	
+	private String statecode;
+    public DomasticShipment(String shipmentid, String customername, String orgin, String destination, double weight,
+			double basecharge, String statecode ) {
+		super(shipmentid, customername, orgin, destination, weight, basecharge);
+		// TODO Auto-generated constructor stub
+		this.statecode=statecode;
+	}
+
+
+
+	@Override
+	double calculateCost() {
+		// TODO Auto-generated method stub
+		return getWeight()*getBasecharge();
+	}
+
+	@Override
+	double displayDetails() {
+		// TODO Auto-generated method stub
+		System.out.println("\nDomastic Shipment Booking:");
+	    System.out.println(" Shipment ID: "+ getShipmentid() );
+	    System.out.println("Customer Name : " + getCustomername());
+	    System.out.println("Orgin : " + getOrgin());
+	    System.out.println("Destination : " + getDestination());
+	    System.out.println("Weignt : " + getWeight());
+	    System.out.println(" " + calculateCost());
+		return 0;
+	}
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

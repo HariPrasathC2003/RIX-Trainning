@@ -1,0 +1,13 @@
+package com.shipmentmanagementsystem;
+
+public class ShipmentBookings {
+	
+	private String shipmentid;
+	private String customername;
+	private String orgin;
+	private String destination;
+	private double weight;
+	private double basecharge;
+	
+
+}

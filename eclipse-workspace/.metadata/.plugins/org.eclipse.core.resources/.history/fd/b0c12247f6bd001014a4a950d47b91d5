@@ -1,0 +1,16 @@
+package com.linkedlist;
+
+import java.util.*;
+public class Linkedlistclass {
+	public static void main(String [] args) {
+		LinkedList<String>l =new LinkedList<>();
+		l.add("three");
+		l.add(0,"two");
+		l.addFirst("one");
+		l.addLast("four");
+		
+		System.out.println(l);
+		
+	}
+
+}

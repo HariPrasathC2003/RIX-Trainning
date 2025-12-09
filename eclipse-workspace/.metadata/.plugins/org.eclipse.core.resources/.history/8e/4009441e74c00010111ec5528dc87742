@@ -1,0 +1,39 @@
+package com.searchdemo;
+import java.util.*;
+
+public class Pratice1 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter the capacity of the queue:");
+        int capacity = sc.nextInt();
+
+        LinkedList<Integer> queue = new LinkedList<>();
+
+        System.out.println("Enter the number of customers:");
+        int n = sc.nextInt();
+
+        System.out.println("Enter customer IDs:");
+        for (int i = 0; i < n; i++) {
+            int x = sc.nextInt();
+            if (queue.size() == capacity) {
+                // Remove oldest element (circular behavior)
+                queue.removeFirst();
+                System.out.println("Queue overflow: Oldest customer removed.");
+            }
+            queue.addLast(x);
+            System.out.println("Current Queue: " + queue);
+        }
+
+        // Serve one customer
+        if (!queue.isEmpty()) {
+            int served = queue.removeFirst();
+            System.out.println("Served customer: " + served);
+        } else {
+            System.out.println("No customers to serve.");
+        }
+
+        System.out.println("Final Queue: " + queue);
+        sc.close();
+    }
+}

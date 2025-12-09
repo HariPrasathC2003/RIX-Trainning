@@ -1,0 +1,58 @@
+package com.shipmentmanagementsystem;
+import java.util.*;
+
+import com.meetingroom.LargeRoom;
+import com.meetingroom.MediumRoom;
+import com.meetingroom.SmallRoom;
+public class MainApp {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Scanner sc=new Scanner(System.in);
+//		ShipmentBookings system= new ShipmentBookings();
+		System.out.println("\n\tWelcome to Shipment Management System\n");
+		while(true) {
+			System.out.println(" 1.Add Shipments\n 2.View All Shipments /n 3.Search Shipment\n 4.Update Shipments\n 5.Delete Shipments\n 6.Exit");
+			System.out.println("Enter the choice");
+			int userinput =sc.nextInt();
+			 switch (userinput) {
+             case 1:
+                 System.out.println("1. Domestic Shipement");
+                 System.out.println("2. International Shipment");
+                 System.out.println("3. Express Shipment");
+                 int input = sc.nextInt();
+                 sc.nextLine();
+
+                 System.out.print("Enter  Shipment ID: ");
+                 String id = sc.next();
+                 System.out.print("Enter Customer Name: ");
+                 String Nm = sc.next();
+                 System.out.print("Enter the Orgin");
+                 String or = sc.next();
+                 System.out.print("Enter Destination : ");
+                 String r = sc.next();
+
+                 if (input == 1) {
+                     System.out.print("Enter maxCapacity: ");
+                     int maxc = sc.nextInt();
+                     system.add(new SmallRoom(id, or, hrs, r, maxc));
+                 } else if (input == 2) {
+                     System.out.print("Has projector (true/false): ");
+                     boolean projector = sc.nextBoolean();
+                     MediumRoom m=new MediumRoom(id, or, hrs, r, projector);
+                     system.add(m);
+                 } else if (input == 3) {
+                     System.out.print("Has video conference (true/false): ");
+                     boolean video = sc.nextBoolean();
+                     System.out.print("Catering included (true/false): ");
+                     boolean catering = sc.nextBoolean();
+                     system.add(new LargeRoom(id, or, hrs, r, video, catering));
+                 }
+                 break;
+
+			 }
+		}
+	}
+	
+
+}

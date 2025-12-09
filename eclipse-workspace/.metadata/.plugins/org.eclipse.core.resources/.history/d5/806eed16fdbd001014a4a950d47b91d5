@@ -1,0 +1,21 @@
+package com.linkedlist;
+
+import java.util.*;
+public class Linkedlistclass {
+	public static void main(String [] args) {
+		LinkedList<String>l =new LinkedList<>();
+		l.add("three");
+		l.add(0,"two");
+		l.addFirst("one");
+		l.addLast("four");
+
+		System.out.println(l);
+		System.out.println(l.get(2));
+		System.out.println(l.getFirst());
+		System.out.println(l.getLast());
+		System.out.println(l.contains("one"));
+		System.out.println(l.indexOf("three"));
+		
+	}
+
+}
