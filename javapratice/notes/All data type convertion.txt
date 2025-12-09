@@ -1,0 +1,184 @@
+All data type convertion
+
+## 🔄 **1. String Conversions**
+
+### ➤ String to int
+
+```java
+String str = "123";
+int num = Integer.parseInt(str);
+```
+
+### ➤ int to String
+
+```java
+int num = 123;
+String str = String.valueOf(num);
+// or
+String str2 = Integer.toString(num);
+```
+
+### ➤ String to double
+
+```java
+String str = "123.45";
+double d = Double.parseDouble(str);
+```
+
+### ➤ double to String
+
+```java
+double d = 123.45;
+String str = String.valueOf(d);
+```
+
+### ➤ String to float
+
+```java
+String str = "12.34";
+float f = Float.parseFloat(str);
+```
+
+### ➤ float to String
+
+```java
+float f = 12.34f;
+String str = String.valueOf(f);
+```
+
+### ➤ String to char
+
+```java
+String str = "Hello";
+char ch = str.charAt(0); // 'H'
+```
+
+### ➤ char to String
+
+```java
+char ch = 'A';
+String str = Character.toString(ch);
+// or
+String str2 = "" + ch;
+```
+
+### ➤ String to boolean
+
+```java
+String str = "true";
+boolean b = Boolean.parseBoolean(str); // true
+```
+
+### ➤ boolean to String
+
+```java
+boolean b = true;
+String str = String.valueOf(b);
+```
+
+***
+
+## 🔄 **2. Numeric Conversions**
+
+### ➤ int to double / float
+
+```java
+int i = 10;
+double d = i; // Implicit casting
+float f = i;  // Implicit casting
+```
+
+### ➤ double / float to int
+
+```java
+double d = 10.99;
+int i = (int) d; // Explicit casting, result: 10
+```
+
+***
+
+## 🔄 **3. char Conversions**
+
+### ➤ char to int
+
+```java
+char ch = 'A';
+int ascii = (int) ch; // 65
+```
+
+### ➤ int to char
+
+```java
+int ascii = 65;
+char ch = (char) ascii; // 'A'
+```
+
+***
+
+## 🔄 **4. boolean Conversions**
+
+### ➤ boolean to int
+
+```java
+boolean b = true;
+int i = b ? 1 : 0;
+```
+
+### ➤ int to boolean
+
+```java
+int i = 1;
+boolean b = (i != 0);
+```
+
+***
+
+## 🔄 **5. Array Conversions**
+
+### ➤ Array to String
+
+```java
+int[] arr = {1, 2, 3};
+String str = Arrays.toString(arr); // "[1, 2, 3]"
+```
+
+### ➤ String to Array
+
+```java
+String str = "apple,banana,grape";
+String[] arr = str.split(",");
+```
+
+### ➤ Array to List
+
+```java
+String[] arr = {"a", "b", "c"};
+List<String> list = Arrays.asList(arr);
+```
+
+### ➤ List to Array
+
+```java
+List<String> list = Arrays.asList("a", "b", "c");
+String[] arr = list.toArray(new String[0]);
+```
+
+### ➤ Array to Set
+
+```java
+String[] arr = {"a", "b", "a"};
+Set<String> set = new HashSet<>(Arrays.asList(arr)); // Removes duplicates
+```
+
+### ➤ Set to Array
+
+```java
+Set<String> set = new HashSet<>();
+set.add("a");
+set.add("b");
+String[] arr = set.toArray(new String[0]);
+```
+
+***
+
+Would you like me to generate a Java file with all these examples for easy reference and testing?

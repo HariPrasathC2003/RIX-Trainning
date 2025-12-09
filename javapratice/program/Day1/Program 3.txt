@@ -1,0 +1,22 @@
+Program 3
+
+package com.practise;
+import java.util.*;
+public class Pratice {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int max =0;
+		int [] arr1 = {1,2,3};
+		int [] arr2= {2,3,4};
+		HashSet<Integer>s =new HashSet<Integer>();
+		for(int i :arr1) {
+			s.add(i);
+		}
+		for(int i :arr2) {
+			s.add(i);
+		}
+		System.out.print(s);
+	}
+
+}

@@ -1,0 +1,22 @@
+Program 4
+package com.practise;
+import java.util.*;
+public class Pratice {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int [] arr1 = {1,3,2};
+		int [] ct = new int[128];
+		for(int i : arr1) {
+			ct[i]++;
+		}
+		for(int i=0; i<ct.length;i++) {
+			if(ct[i]>0) {
+				System.out.println(i);
+			}
+		}
+	}
+
+}
+
+

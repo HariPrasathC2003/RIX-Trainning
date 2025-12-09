@@ -1,0 +1,116 @@
+package com.searchdemo;
+import java.util.*;
+
+public class Pratice1 {
+
+    public static int serve(LinkedList<Integer> c) {
+        return c.removeFirst(); // removes and returns the first element
+    }
+
+    public static void main(String[] args) {
+        LinkedList<Integer> c = new LinkedList<>();
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println("Enter the number of customers:");
+        int n = sc.nextInt();
+
+        System.out.println("Enter customer IDs:");
+        for (int i = 0; i < n; i++) {
+            int x = sc.nextInt();
+            c.add(x);
+        }
+        serve(c);
+
+        System.out.println(c);
+
+    }
+}
+
+
+
+package com.searchdemo;
+import java.util.*;
+
+public class Pratice1 {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+
+
+               LinkedList<Integer> queue = new LinkedList<>();
+
+               System.out.println("Enter the number of customers:");
+               int n = sc.nextInt();
+
+               System.out.println("Enter the capacity of the queue:");
+                      int capacity = sc.nextInt();
+
+               System.out.println("Enter customer IDs:");
+               for (int i = 0; i < n; i++) {
+                   int x = sc.nextInt();
+
+                   if (queue.size() == capacity) {
+                       System.out.println("Queue Overflow Error");
+                   }
+
+                   queue.addLast(x);
+                  
+               }
+
+           }
+}
+
+
+public class SimpleQueue {
+    int[] queue;
+    int front, rear, capacity;
+
+    public SimpleQueue(int capacity) {
+        this.capacity = capacity;
+        queue = new int[capacity];
+        front = 0;
+        rear = -1;
+    }
+
+    // Enqueue
+    public void enqueue(int data) {
+        if (rear == capacity - 1) {
+            System.out.println("Queue Overflow!");
+            return;
+        }
+        queue[++rear] = data;
+    }
+
+    // Dequeue
+    public void dequeue() {
+        if (front > rear) {
+            System.out.println("Queue Underflow!");
+            return;
+        }
+        System.out.println("Dequeued: " + queue[front++]);
+    }
+
+    // Display
+    public void display() {
+        if (front > rear) {
+            System.out.println("Queue is empty!");
+            return;
+        }
+        System.out.print("Queue: ");
+        for (int i = front; i <= rear; i++) {
+            System.out.print(queue[i] + " ");
+        }
+        System.out.println();
+    }
+
+    public static void main(String[] args) {
+        SimpleQueue q = new SimpleQueue(3);
+        q.enqueue(10);
+        q.enqueue(20);
+        q.enqueue(30);
+        q.display();
+        q.enqueue(40); // Overflow
+        q.dequeue();
+        q.display();
+    }
+}

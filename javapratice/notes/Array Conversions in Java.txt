@@ -1,0 +1,64 @@
+Array Conversions in Java**
+
+### 1. **Array to List**
+
+```java
+String[] array = {"apple", "banana", "cherry"};
+List<String> list = Arrays.asList(array);
+```
+
+### 2. **List to Array**
+
+```java
+List<String> list = Arrays.asList("apple", "banana", "cherry");
+String[] array = list.toArray(new String[0]);
+```
+
+### 3. **Array to String**
+
+```java
+int[] arr = {1, 2, 3, 4};
+System.out.println(Arrays.toString(arr)); // Outputs: [1, 2, 3, 4]
+```
+
+### 4. **String to Array**
+
+```java
+String str = "apple,banana,cherry";
+String[] array = str.split(",");
+```
+
+### 5. **Array to Set**
+
+```java
+String[] array = {"apple", "banana", "apple"};
+Set<String> set = new HashSet<>(Arrays.asList(array)); // Removes duplicates
+```
+
+### 6. **Set to Array**
+
+```java
+Set<String> set = new HashSet<>();
+set.add("apple");
+set.add("banana");
+
+String[] array = set.toArray(new String[0]);
+```
+
+### 7. **Array of Primitives to ArrayList**
+
+```java
+int[] arr = {1, 2, 3, 4};
+List<Integer> list = Arrays.stream(arr).boxed().collect(Collectors.toList());
+```
+
+### 8. **ArrayList to Array of Primitives**
+
+```java
+List<Integer> list = Arrays.asList(1, 2, 3, 4);
+int[] arr = list.stream().mapToInt(Integer::intValue).toArray();
+```
+
+***
+
+Would you like me to create a downloadable Java file with all these examples, or perhaps a Page where you can edit and expand on this content interactively?

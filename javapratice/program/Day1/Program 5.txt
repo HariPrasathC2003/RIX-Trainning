@@ -1,0 +1,35 @@
+Program 5
+
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+       String [] val = {"2","1","+","3","*"};
+       List<Integer> al = cxnew ArrayList<>();
+       for(String st : val){
+           if(st.equals("+") || st.equals("-") || st.equals("*") || st.equals("/")){
+                   int a = al.remove(al.size()-1);
+                   int b = al.remove(al.size()-1);
+                   int result = 0;
+                   switch(st){
+                       case "+" :
+                           result = a + b;
+                           break;
+                       case "-" :
+                           result = a - b;
+                           break;
+                       case "*" :
+                           result = a * b;
+                           break;
+                       case "/" :
+                           result = a / b;
+                           break;
+                   }
+                  al.add(result);
+           }
+           else{
+               al.add(Integer.parseInt(st));
+           }
+       }
+       System.out.println(al.get(0));
+    }
+}

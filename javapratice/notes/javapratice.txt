@@ -1,0 +1,107 @@
+public class SumOfDigitsInString {
+    public static void main(String[] args) {
+        String input = "hh1ar2i4";
+        int sum = 0;
+
+        for (int i = 0; i < input.length(); i++) {
+            char ch = input.charAt(i);
+            if (Character.isDigit(ch)) {
+                System.out.print(ch+" ");
+                sum += Character.getNumericValue(ch);
+            }
+        }
+        System.out.println(sum);
+        int c[] = new int [128];
+        int max=0;
+        char maxc='\0';
+        for(char k : input.toCharArray()){
+            c[k]++;
+        }
+        for(int j=0;j<c.length;j++){
+            if(c[j]>0){
+                if (max<c[j]){
+                    max=c[j];
+                    maxc=(char)j;
+                }
+                System.out.println((char)j +"  "+ c[j]);
+            }
+        }
+        System.out.println(maxc);
+    }
+}
+
+import java.util.Arrays;
+import java.util.Scanner;
+
+public class AscendingCheckWithSort {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        System.out.print("Enter a number: ");
+        String numberStr = scanner.nextLine();
+        char[] digits = numberStr.toCharArray();
+        char[] sortedDigits = digits.clone();
+        System.out.println(sortedDigits);
+        Arrays.sort(sortedDigits);
+        if (Arrays.equals(digits, sortedDigits)) {
+            System.out.println("The digits are in ascending order.");
+        } else {
+            System.out.println("The digits are NOT in ascending order.");
+        }
+    }
+}
+
+
+package com.practise;
+import java.util.*;
+
+public class Sample {
+
+    public static void main(String[] args) {
+    
+        int[] arr = {123, 234, 456, 678, 891};
+        int[] res = new int[arr.length];
+
+        for (int i = 0; i < arr.length; i++) {
+            int num = arr[i];
+            int rev = 0;
+            while (num > 0) {
+                int k = num % 10;
+                rev = rev * 10 + k;
+                num /= 10;
+            }
+            res[i] = rev;
+        }
+
+        for (int num : res) {
+            System.out.print(num + " ");
+        }
+    }
+}
+
+
+
+// Online Java Compiler
+// Use this editor to write, compile and run your Java code online
+import java.util.*;
+class Main {
+    public static void main(String[] args) {
+        int n =3;
+        Scanner sc= new Scanner (System.in);
+        int [] arr = new int[n];
+        for (int i=0;i<n;i++){
+            arr[i]=sc.nextInt();
+        }
+        for(int i : arr){
+            swappie(i);
+        }
+    }
+    public static void swappie(int i){
+        int rev=0;
+        while(i!=0){
+            int dig =i%10;
+            rev =rev*10 + dig;
+            i/=10;
+        }
+        System.out.println(rev);
+    }
+}
